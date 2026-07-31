@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我要当市长 · 公民档案室</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700;900&family=Noto+Sans+SC:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap');
+  :root{
+    --ink:#1a1a2e; --paper:#f2ede3; --paper-dim:#e9e1d2;
+    --seal:#a13d3d; --steel:#445064; --ash:#8b8578;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:'Noto Sans SC',sans-serif;line-height:1.7;}
+  .bar{border-bottom:3px solid var(--ink);padding:1.2rem 1.5rem;display:flex;justify-content:space-between;align-items:center;max-width:980px;margin:0 auto;}
+  .bar a{color:var(--steel);text-decoration:none;font-family:'Roboto Mono',monospace;font-size:.8rem;}
+  .head{border-left:4px solid var(--seal);padding:0 0 0 1.4rem;margin:2.2rem auto 0;max-width:900px;padding-right:1.5rem;}
+  .head .tag{font-family:'Roboto Mono',monospace;font-size:.72rem;color:var(--ash);letter-spacing:.15em;}
+  .head h1{font-family:'Noto Serif SC',serif;font-size:clamp(1.9rem,5vw,2.6rem);margin:.3rem 0 .8rem;}
+  .wrap{max-width:900px;margin:0 auto;padding:1.2rem 1.5rem 4rem;}
+  .rule{border:0;border-top:1px solid #cfc5b0;margin:2rem 0;}
+  h2{font-family:'Noto Serif SC',serif;font-size:1.35rem;border-bottom:2px solid var(--ink);padding-bottom:.4rem;}
+  .box{background:var(--paper-dim);border:1px solid #cfc5b0;padding:1.4rem 1.6rem;margin-bottom:1.6rem;}
+  .box p{margin:.3rem 0;}
+  .cta{display:inline-block;margin-top:.6rem;background:var(--seal);color:var(--paper);padding:.6rem 1.2rem;text-decoration:none;font-family:'Roboto Mono',monospace;font-size:.85rem;}
+  .list li{margin-bottom:1rem;}
+  .list .city{font-family:'Roboto Mono',monospace;color:var(--steel);font-size:.8rem;}
+  #giscus-container{margin-top:2.5rem;}
+</style>
+</head>
+<body>
+
+<div class="bar"><a href="../index.html">&larr; 返回档案室首页</a><span></span></div>
+
+<div class="head">
+  <div class="tag">CASE FILE 02 · 参选征集</div>
+  <h1>我要当市长</h1>
+</div>
+
+<div class="wrap">
+
+  <p>模拟美国式市长竞选形式，向所有中国公民开放：你可以为自己所在的城市提出参选，用文章、音频或视频阐述你会如何治理这座城市。评论区投票，公开、透明、可追溯。</p>
+
+  <div class="box">
+    <p><b>参选须知</b></p>
+    <p>1. 一律使用化名，不要求也不鼓励提交真实姓名或可识别身份信息。</p>
+    <p>2. 参选材料以文章为主，音频/视频为辅，内容需围绕你所在城市的实际治理议题展开。</p>
+    <p>3. 提交后将在本页面下方以候选人卡片形式展示，读者可在评论区留言支持。</p>
+    <a class="cta" href="mailto:占位邮箱@example.com">提交参选材料</a>
+  </div>
+
+  <hr class="rule">
+
+  <h2>当前候选人</h2>
+  <ul class="list">
+    <li>暂无候选人参选。第一位参选者的城市将会显示在这里。</li>
+  </ul>
+
+  <hr class="rule">
+
+  <h2>评论 / 投票</h2>
+  <div id="giscus-container">
+    <!--
+      这里接入 Giscus（免费评论系统，基于 GitHub Discussions）。
+      配置步骤：
+      1. 访问 https://giscus.app
+      2. 输入本仓库地址 riveradio/riveradio.github.io，按提示在仓库 Settings → General 中开启 Discussions 功能
+      3. giscus.app 会生成一段 <script> 代码，把它粘贴替换掉这条注释即可
+      4. 读者可以用化名/GitHub 账号评论和点 👍 反应，天然支持"投票"效果
+    -->
+    <p style="color:#8b8578;font-family:'Roboto Mono',monospace;font-size:.85rem;">评论系统接入中，敬请期待。</p>
+  </div>
+
+</div>
+
+</body>
+</html>

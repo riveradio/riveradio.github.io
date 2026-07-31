@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>小河电台</title>
+<title>小河电台 RIVERADIO</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap');
 
@@ -44,6 +44,16 @@
     font-size:clamp(2.1rem, 6vw, 3.2rem);
     margin:.4rem 0 .3rem;
     letter-spacing:.04em;
+  }
+  .masthead h1 .callsign{
+    display:block;
+    font-family:'Roboto Mono', monospace;
+    font-size:.9rem;
+    font-weight:500;
+    letter-spacing:.35em;
+    color:var(--steel);
+    margin-top:.5rem;
+    text-transform:uppercase;
   }
   .masthead p.sub{
     font-family:'Noto Serif SC', serif;
@@ -118,6 +128,7 @@
     opacity:.55;
     letter-spacing:.08em;
     transition:opacity .18s ease;
+    white-space:nowrap;
   }
   .card:hover .stamp{opacity:1;}
 
@@ -140,46 +151,46 @@
 <body>
 
   <div class="masthead">
-    <div class="tag">ARCHIVE · 独立公民档案</div>
-    <h1>小河电台</h1>
-    <p class="sub">记录 · 追问 · 不被遗忘</p>
+    <div class="tag">ON AIR · 独立发声</div>
+    <h1>小河电台<span class="callsign">RIVERADIO</span></h1>
+    <p class="sub">广播 · 记录 · 不被静音</p>
   </div>
 
   <div class="wrap">
-    <p class="intro">小河电台收录并延续<b>编程随想</b>的博客内容与思想遗产，并新增三个持续追踪的公民议题档案。所有内容欢迎转载、镜像与传播。</p>
+    <p class="intro">小河电台收录并延续<b>编程随想</b>的博客内容与思想遗产，并新增三个持续更新的公民议题频道。所有内容欢迎转载、镜像与传播。</p>
 
     <div class="grid">
       <a class="card mirror" href="mirror/index.html">
-        <div class="num">档案 01 · 镜像</div>
+        <div class="num">频道 01 · 镜像</div>
         <h2>编程随想的博客</h2>
         <p>完整编程随想博客含历史文章与评论区。原作者因这些文字被判刑入狱——我们选择让这些文字继续被读到。</p>
-        <div class="stamp">已归档</div>
+        <div class="stamp">不消失的声音</div>
       </a>
 
       <a class="card mayor" href="mayor/index.html">
-        <div class="num">档案 02 · 参选</div>
+        <div class="num">频道 02 · 参选</div>
         <h2>我要当市长</h2>
         <p>模拟美国总统竞选形式，任何中国公民均可提出参选自己所在城市的市长。化名参选，音频、文章与评论区投票。</p>
-        <div class="stamp">征集中</div>
+        <div class="stamp">持续发声</div>
       </a>
 
       <a class="card lockdown" href="lockdown/index.html">
-        <div class="num">档案 03 · 记录</div>
+        <div class="num">频道 03 · 记录</div>
         <h2>封城记</h2>
         <p>记录武汉封城期间，普通人承受的真实伤害。文字与影像并存，为不该被抹去的记忆存证。</p>
-        <div class="stamp">持续更新</div>
+        <div class="stamp">持续发声</div>
       </a>
 
       <a class="card money" href="money/index.html">
-        <div class="num">档案 04 · 追踪</div>
+        <div class="num">频道 04 · 追踪</div>
         <h2>钱去哪了</h2>
         <p>追踪、梳理中国政府财政收入的实际流向，用公开数据说话。</p>
-        <div class="stamp">持续更新</div>
+        <div class="stamp">持续发声</div>
       </a>
     </div>
   </div>
 
-  <footer>本站为独立公民档案项目 · 内容欢迎镜像与转载 · 请注明来源</footer>
+  <footer>小河电台 · 独立发声项目 · 内容欢迎镜像与转载 · 请注明来源</footer>
 
 </body>
 </html>
